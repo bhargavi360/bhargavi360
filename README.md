@@ -1,247 +1,158 @@
 
-<!-- ======================================================
-     KANDULA BHARGAVI | GITHUB PROFILE README
-     Repository: bhargavi360
-====================================================== -->
 
-<div align="center">
+\<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=200&section=header&text=Kandula%20Bhargavi&fontSize=45&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%20%26%20Data%20Science&descAlignY=60&descSize=16&animation=fadeIn"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:07152E,50:123B70,100:00BFFF&height=210&section=header&text=Bhargavi%20Kandula&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%7C%20AI%20%26%20Data%20Science%20Enthusiast&descSize=15&descAlignY=58](https://capsule-render.vercel.app/api?type=waving\&color=0:07152E,50:123B70,100:00BFFF\&height=210\&section=header\&text=Bhargavi%20Kandula\&fontSize=46\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=36\&desc=Software%20Developer%20%7C%20AI%20%26%20Data%20Science%20Enthusiast\&descSize=15\&descAlignY=58)" width="100%"/>
 
-<a href="https://github.com/bhargavi360">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Software+Development+Enthusiast;Java+%7C+DSA+%7C+Problem+Solving;Full+Stack+Developer;AI+%26+Machine+Learning+Explorer;Building+Real+World+Applications" alt="Typing Animation"/>
-</a>
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Computer+Science+Undergraduate+%F0%9F%92%BB;Java+%7C+DSA+%7C+Full+Stack+Development;Building+AI-Powered+Applications;700%2B+Coding+Problems+Solved;Always+Learning.+Always+Building](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=750\&lines=Computer+Science+Undergraduate+%F0%9F%92%BB;Java+%7C+DSA+%7C+Full+Stack+Development;Building+AI-Powered+Applications;700%2B+Coding+Problems+Solved;Always+Learning.+Always+Building)." />
 
-<br/><br/>
+\<br/>
 
-<img src="https://komarev.com/ghpvc/?username=bhargavi360&label=PROFILE+VIEWS&color=2563EB&style=for-the-badge"/>
+\<a href="[https://github.com/bhargavi360](https://github.com/bhargavi360)">
+\<img src="[https://komarev.com/ghpvc/?username=bhargavi360&label=PROFILE%20VIEWS&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=bhargavi360\&label=PROFILE%20VIEWS\&color=0e75b6\&style=flat)" />
+\</a>
 
-<a href="https://github.com/bhargavi360?tab=followers">
-<img src="https://img.shields.io/github/followers/bhargavi360?label=Followers&style=for-the-badge&color=0EA5E9"/>
-</a>
-
-</div>
-
----
+\</div>
 
 ## 👩‍💻 About Me
 
-<img align="right" width="230" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding animation"/>
+I'm **Bhargavi Kandula**, a Computer Science undergraduate at **Parul University**, passionate about software engineering, problem-solving and building practical applications.
 
-Hello! I'm **Kandula Bhargavi**, a Computer Science undergraduate at **Parul University**.
-
-I'm passionate about software development, problem-solving, artificial intelligence and building practical applications.
-
-- 🎓 B.Tech Computer Science | 2024–2028
-- 💻 Strong foundation in Java and Data Structures & Algorithms.
-- 🧠 Solved 700+ DSA problems across coding platforms.
-- 🚀 Interested in Full Stack and Backend Development.
-- 🤖 Exploring AI, Machine Learning and intelligent applications.
-- ☁️ Learning Docker, Kubernetes and CI/CD.
+- 🎓 B.Tech in Computer Science | 2024–2028
+- 💻 Focused on Software Development and Data Structures & Algorithms.
+- 🚀 Building full-stack applications and AI-powered solutions.
+- 🧩 Solved 700+ coding problems across platforms.
+- 🌱 Currently improving Java, DSA, backend development and system design.
 - 🎯 Aspiring Software Development Engineer.
 
-<br clear="right"/>
+## 💻 Technical Skills
 
----
+**Programming Languages**
 
-## 💻 My Tech Stack
+\<p> \<img src="[https://skillicons.dev/icons?i=java,python,c,js,ts](https://skillicons.dev/icons?i=java,python,c,js,ts)" /> \</p>
 
-<div align="center">
+**Frontend Development**
 
-### Programming Languages
+\<p> \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind)" /> \</p>
 
-<img src="https://skillicons.dev/icons?i=java,python,c,js,ts&theme=dark"/>
+**Backend Development**
 
-### Frontend Development
+\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi](https://skillicons.dev/icons?i=nodejs,express,fastapi)" /> \</p>
 
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=dark"/>
+**AI / Machine Learning & Data Science**
 
-### Backend Development
+\<p> \<img src="[https://skillicons.dev/icons?i=python,pytorch](https://skillicons.dev/icons?i=python,pytorch)" /> \</p>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark"/>
+`NumPy` · `Pandas` · `Scikit-learn` · `Matplotlib` · `Seaborn` · `OpenCV` · `Gemini API`
 
-### Databases
+**Databases & Developer Tools**
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite&theme=dark"/>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mongodb,mysql,sqlite,git,github,docker,kubernetes,vscode,postman](https://skillicons.dev/icons?i=mongodb,mysql,sqlite,git,github,docker,kubernetes,vscode,postman)" />
+\</p>
 
-### AI & Machine Learning
+**Core Computer Science**
 
-<img src="https://skillicons.dev/icons?i=python,pytorch&theme=dark"/>
-
-### Tools & DevOps
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,postman,vscode&theme=dark"/>
-
-</div>
-
----
+`Data Structures & Algorithms` · `OOP` · `DBMS` · `Operating Systems` · `Computer Networks` · `System Design Basics`
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 1. AI-Powered Smart Wardrobe & Outfit Recommendation System
 
-### 👗 AI-Powered Smart Wardrobe
+An AI-powered application that helps users organize their wardrobe and receive personalized outfit recommendations.
 
-**Tech Stack**
+- Implemented clothing classification using MobileNetV2.
+- Used OpenCV for clothing color extraction.
+- Integrated Gemini API for personalized outfit recommendations.
+- Developed wardrobe management and saved outfit features.
+- Built a responsive frontend and backend API.
 
-Next.js · React · FastAPI · MongoDB · MobileNetV2 · OpenCV · Gemini API
+**Tech Stack:** Next.js, React, Tailwind CSS, FastAPI, Python, MongoDB, MobileNetV2, OpenCV, Gemini API.
 
-**Key Features**
+### 2. AI-Powered Matchmaker Dashboard
 
-- AI-based clothing classification.
-- Garment attribute extraction.
-- Personalized outfit recommendations.
-- Wardrobe management.
-- Outfit customization and saving.
-- Responsive web interface.
+An intelligent matchmaking dashboard designed to manage customer profiles and generate compatibility-based recommendations.
 
-</td>
+- Developed customer profile and preference management.
+- Implemented compatibility scoring.
+- Integrated Gemini API for personalized explanations and email content.
+- Built REST API-based application workflows.
+- Used database persistence for application data.
 
-<td width="50%" valign="top">
+**Tech Stack:** Next.js, React, JavaScript, REST APIs, Gemini API, SQLite.
 
-### 🤝 AI-Powered Matchmaker
+### 3. Mutual Fund Data Analytics
 
-**Tech Stack**
+An end-to-end financial data analytics project focused on mutual fund performance, investor transactions and risk analysis.
 
-Next.js · React · JavaScript · REST APIs · Gemini API · SQLite
+- Cleaned, processed and validated multiple financial datasets.
+- Built a SQLite database for structured financial data.
+- Analyzed NAV history, AUM, SIP inflows and investor transactions.
+- Performed risk analysis using Sharpe Ratio, VaR and CVaR.
+- Created exploratory data analysis reports and visualizations.
 
-**Key Features**
+**Tech Stack:** Python, Pandas, NumPy, Matplotlib, SQLite, SQL.
 
-- Interactive matchmaking dashboard.
-- Customer profile management.
-- Compatibility scoring.
-- AI-generated match explanations.
-- Personalized email generation.
-- Automated recommendation workflows.
+## 🧠 Problem Solving & DSA
 
-</td>
-</tr>
-</table>
+\<div align="center">
 
-<div align="center">
+\<img src="[https://img.shields.io/badge/700%2B-Problems%20Solved-2563EB?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/700%2B-Problems%20Solved-2563EB?style=for-the-badge\&logo=leetcode\&logoColor=white)"/>
 
-<a href="https://github.com/bhargavi360?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20All%20Projects-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+\<img src="[https://img.shields.io/badge/400%2B-LeetCode%20Problems-orange?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/400%2B-LeetCode%20Problems-orange?style=for-the-badge\&logo=leetcode\&logoColor=white)"/>
 
-</div>
+\</div>
 
----
+- Practicing Data Structures and Algorithms using Java.
+- Focused on arrays, strings, linked lists, trees, graphs, recursion and dynamic programming.
+- Continuously improving problem-solving and coding efficiency.
 
-## 🧠 Problem Solving & Coding
+## 📊 GitHub Analytics
 
-<div align="center">
+\<div align="center">
 
-<img src="https://img.shields.io/badge/DSA%20Problems%20Solved-700%2B-blue?style=for-the-badge&logo=leetcode&logoColor=white"/>
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=bhargavi360&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=bhargavi360\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
 
-<img src="https://img.shields.io/badge/LeetCode-400%2B-orange?style=for-the-badge&logo=leetcode&logoColor=white"/>
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=bhargavi360&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=bhargavi360\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
 
-<br/><br/>
+\<img width="75%" src="[https://streak-stats.demolab.com?user=bhargavi360&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=bhargavi360\&theme=tokyonight\&hide_border=true)"/>
 
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=flat-square&logo=leetcode&logoColor=black"/>
-</a>
+\</div>
 
-<a href="https://www.geeksforgeeks.org/">
-<img src="https://img.shields.io/badge/GeeksforGeeks-Practice-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white"/>
-</a>
+## 🐍 Contribution Activity
 
-<a href="https://codeforces.com/">
-<img src="https://img.shields.io/badge/Codeforces-Practice-445F9D?style=flat-square&logo=codeforces&logoColor=white"/>
-</a>
+\<div align="center">
 
-<a href="https://www.codechef.com/">
-<img src="https://img.shields.io/badge/CodeChef-Practice-5B4638?style=flat-square&logo=codechef&logoColor=white"/>
-</a>
+\<img src="[https://raw.githubusercontent.com/bhargavi360/bhargavi360/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/bhargavi360/bhargavi360/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution snake animation" width="100%"/>
 
-</div>
+\</div>
 
----
+## 🏆 Certifications & Achievements
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bhargavi360&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=bhargavi360&theme=tokyonight&hide_border=true"/>
-
-<br/><br/>
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhargavi360&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
-
-</div>
-
----
-
-## 🐍 GitHub Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/bhargavi360/bhargavi360/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
-
-</div>
-
----
-
-## 🏆 Achievements & Certifications
-
-- 🥇 Solved 700+ DSA problems across coding platforms.
-- 💻 Solved 400+ problems on LeetCode.
-- 📜 GenAI Powered Data Analytics Job Simulation – Forage.
-- 📜 Python Programming – GeeksforGeeks.
-- 📜 Full Stack Development – Apna College.
-- 📜 AINCAT 2026 – Naukri Campus.
-
----
-
-## 📚 Core Computer Science
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/Object%20Oriented%20Programming-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/DBMS-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/Operating%20Systems-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/Computer%20Networks-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/System%20Design-2563EB?style=flat-square"/>
-
-</div>
-
----
+- GenAI Powered Data Analytics Job Simulation — Forage
+- Python Programming — GeeksforGeeks
+- Full Stack Development — Apna College
+- AINCAT 2026 — Naukri Campus
+- Solved 700+ coding problems across programming platforms.
 
 ## 🤝 Let's Connect
 
-<div align="center">
+\<div align="center">
 
-<a href="https://www.linkedin.com/in/bhargavi-kandula/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+\<a href="[https://linkedin.com/in/bhargavi-kandula](https://linkedin.com/in/bhargavi-kandula)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
 
-<a href="https://github.com/bhargavi360">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+\<a href="[https://github.com/bhargavi360](https://github.com/bhargavi360)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
-<a href="https://portfolio-azure-iota-85.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+\<a href="[https://portfolio-azure-iota-85.vercel.app/](https://portfolio-azure-iota-85.vercel.app/)"> \<img src="[https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/> \</a>
 
-<a href="mailto:bbhargavi360@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+\<a href="mailto\:bbhargavi360\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
 
-</div>
+\</div>
 
----
+\<div align="center">
 
-<div align="center">
+### ✨ Building Skills. Solving Problems. Creating Impact.
 
-### 💙 Thanks for visiting my profile!
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:07152E,50:123B70,100:00BFFF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:07152E,50:123B70,100:00BFFF\&height=120\&section=footer)" width="100%"/>
 
-**Code | Learn | Build | Repeat**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1D4ED8,100:0F172A&height=120&section=footer"/>
-
-</div>
+\</div>
